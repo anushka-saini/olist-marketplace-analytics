@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Raw Olist dataset - do not commit
 data/raw/*.csv
 
@@ -11,4 +12,24 @@ venv/
 .ipynb_checkpoints/
 
 # Environment variables
+=======
+# Virtual environment
+venv/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Environment/secrets
+>>>>>>> 50aa44b (Add project gitignore)
 .env
